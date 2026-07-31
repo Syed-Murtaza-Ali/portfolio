@@ -1,7 +1,7 @@
 function GlassCard({ children, className = "" }) {
     return (
         <div
-            className={`rounded-3xl border border-white/10 bg-white/[0.035] backdrop-blur-2xl shadow-[0_0_40px_rgba(0,0,0,0.25)] transition-all duration-300 ${className}`}
+            className={`rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.35)] ${className}`}
         >
             {children}
         </div>

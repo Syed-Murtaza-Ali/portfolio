@@ -35,7 +35,7 @@ function Expertise() {
                 {technologies.map((tech) => (
                     <div
                         key={tech}
-                        className="rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-4 text-gray-300 transition hover:border-sky-500/30 hover:bg-white/[0.05]"
+                        className="rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-4 text-gray-300 transition hover:border-electric-iris/30 hover:bg-white/[0.05]"
                     >
                         {tech}
                     </div>

@@ -1,4 +1,3 @@
-// Contact.jsx
 import { useState } from "react";
 import Section from "../components/Section";
 import SectionTitle from "../components/SectionTitle";
@@ -27,7 +26,6 @@ function Contact() {
                 <SectionTitle
                     eyebrow="CONTACT"
                     title="<Let's build something meaningful/>"
-                    titleClassName="text-2xl md:text-3xl"
                     description="Whether it's AI, machine learning, analytics or modern web applications, I'm always interested in discussing exciting opportunities."
                     align="center"
                 />
@@ -37,11 +35,11 @@ function Contact() {
                         {copied ? "Email Copied!" : "Email Me"}
                     </Button>
 
-                    <Button href={'https://www.linkedin.com/in/syedmurtazaali1210'} target="_blank" rel="noopener noreferrer">
+                    <Button href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">
                         LinkedIn
                     </Button>
 
-                    <Button href={'https://github.com/Syed-Murtaza-Ali'} target="_blank" rel="noopener noreferrer">
+                    <Button href={profile.links.github} target="_blank" rel="noopener noreferrer">
                         GitHub
                     </Button>
                 </div>

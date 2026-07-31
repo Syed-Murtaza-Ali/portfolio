@@ -62,7 +62,7 @@ function TechTags({ items, size = "sm", className = "" }) {
             {items.map((tech) => (
                 <span
                     key={tech}
-                    className={`tech-tag inline-block rounded-full border border-white/10 bg-white/[0.03] opacity-0 text-gray-300 transition-colors hover:border-sky-500/40 hover:text-sky-300 ${sizeClasses}`}
+                    className={`tech-tag inline-block rounded-full border border-white/10 bg-white/[0.03] opacity-0 text-gray-300 transition-colors hover:border-electric-iris/40 hover:text-electric-iris ${sizeClasses}`}
                     style={{ transformOrigin: "center", willChange: "transform" }}
                 >
                     {tech}

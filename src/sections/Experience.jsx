@@ -30,7 +30,7 @@ function Experience() {
                     {experience.map((item) => (
                         <div key={item.id} className="relative md:pl-16">
                             {/* Dot */}
-                            <div className="absolute left-0 top-8 hidden h-10 w-10 items-center justify-center rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-400 md:flex">
+                            <div className="absolute left-0 top-8 hidden h-10 w-10 items-center justify-center rounded-full border border-electric-iris/30 bg-electric-iris/10 text-electric-iris md:flex">
                                 <HiBriefcase />
                             </div>
 
@@ -40,7 +40,7 @@ function Experience() {
                                         <h3 className="text-2xl font-bold text-white">
                                             {item.role}
                                         </h3>
-                                        <p className="mt-2 text-sky-400">
+                                        <p className="mt-2 text-electric-iris">
                                             {item.company}
                                         </p>
                                     </div>

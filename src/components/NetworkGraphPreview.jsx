@@ -71,7 +71,7 @@ function NetworkGraphPreview() {
     }, []);
 
     return (
-        <div className="relative flex h-full min-h-[360px] w-full items-center justify-center overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900">
+        <div className="relative flex h-full min-h-[360px] w-full items-center justify-center overflow-hidden bg-gradient-to-br from-neutral-900 via-black to-neutral-900">
             <svg
                 ref={svgRef}
                 viewBox="0 0 380 260"
@@ -88,7 +88,7 @@ function NetworkGraphPreview() {
                             y1={from.y}
                             x2={to.x}
                             y2={to.y}
-                            stroke="#38bdf8"
+                            stroke="#8052ff"
                             strokeWidth="1.5"
                             strokeDasharray="6 6"
                             strokeDashoffset="24"
@@ -104,7 +104,7 @@ function NetworkGraphPreview() {
                             cx={n.x}
                             cy={n.y}
                             r="9"
-                            fill="#38bdf8"
+                            fill="#8052ff"
                             opacity="0.4"
                             style={{ transformBox: "fill-box", transformOrigin: "50% 50%" }}
                         />
@@ -113,8 +113,8 @@ function NetworkGraphPreview() {
                             cx={n.x}
                             cy={n.y}
                             r="6"
-                            fill="#0ea5e9"
-                            stroke="#e0f2fe"
+                            fill="#6c3ef0"
+                            stroke="#ded4ff"
                             strokeWidth="1"
                             style={{ transformBox: "fill-box", transformOrigin: "50% 50%" }}
                         />
@@ -123,7 +123,7 @@ function NetworkGraphPreview() {
                             y={n.y - 16}
                             textAnchor="middle"
                             fontSize="10"
-                            fill="#94a3b8"
+                            fill="#9a9a9a"
                             className="select-none"
                         >
                             {n.label}

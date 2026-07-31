@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import profile from "../data/profile";
 import Container from "./Container";
@@ -15,34 +15,17 @@ const links = [
 
 function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
-    const [scrolled, setScrolled] = useState(false);
-
-    useEffect(() => {
-        const handleScroll = () => {
-            setScrolled(window.scrollY > 25);
-        };
-
-        window.addEventListener("scroll", handleScroll);
-
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50">
+        <header className="fixed inset-x-0 top-0 z-50 bg-black">
             <Container>
-                <div
-                    className={`mt-5 flex h-16 items-center justify-between rounded-2xl border transition-all duration-300 ${scrolled
-                        ? "border-white/10 bg-slate-950/85 shadow-2xl backdrop-blur-2xl"
-                        : "border-transparent bg-transparent"
-                        } px-6`}
-                >
+                <div className="flex h-20 items-center justify-between">
                     {/* Logo */}
-                    <a
-                        href="#hero"
+                    <a href="#hero"
                         className="text-lg font-semibold tracking-tight text-white"
                     >
                         {"<"}Murtaza
-                        <span className="text-sky-400">/</span>
+                        <span className="text-[#8052ff]">/</span>
                         {">"}
                     </a>
 
@@ -53,7 +36,7 @@ function Navbar() {
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="text-sm text-gray-400 transition hover:text-white"
+                                className="text-sm font-semibold uppercase tracking-[0.025em] text-[#9a9a9a] transition hover:text-white"
                             >
                                 {link.name}
                             </a>
@@ -77,33 +60,37 @@ function Navbar() {
                     <button
                         onClick={() => setMobileOpen(!mobileOpen)}
                         className="lg:hidden text-white"
+                        aria-label="Toggle menu"
+                        aria-expanded={mobileOpen}
                     >
                         {mobileOpen ? <HiXMark size={28} /> : <HiBars3 size={28} />}
                     </button>
                 </div>
 
-                {mobileOpen && (
-                    <div className="mt-3 rounded-2xl border border-white/10 bg-slate-950/90 backdrop-blur-xl p-6 lg:hidden">
-                        <nav className="flex flex-col gap-6">
-                            {links.map((link) => (
-                                <a
-                                    key={link.name}
-                                    href={link.href}
-                                    onClick={() => setMobileOpen(false)}
-                                    className="text-gray-300"
-                                >
-                                    {link.name}
-                                </a>
-                            ))}
+                {
+                    mobileOpen && (
+                        <div className="mt-3 bg-black p-6 lg:hidden">
+                            <nav className="flex flex-col gap-6">
+                                {links.map((link) => (
+                                    <a
+                                        key={link.name}
+                                        href={link.href}
+                                        onClick={() => setMobileOpen(false)}
+                                        className="text-sm font-semibold uppercase tracking-[0.025em] text-[#9a9a9a] transition hover:text-white"
+                                    >
+                                        {link.name}
+                                    </a>
+                                ))}
 
-                            <Button primary href={profile.links.resume} target="_blank" rel="noopener noreferrer" download>
-                                Resume
-                            </Button>
-                        </nav>
-                    </div>
-                )}
-            </Container>
-        </header>
+                                <Button primary href={profile.links.resume} target="_blank" rel="noopener noreferrer" download>
+                                    Resume
+                                </Button>
+                            </nav>
+                        </div >
+                    )
+                }
+            </Container >
+        </header >
     );
 }
 

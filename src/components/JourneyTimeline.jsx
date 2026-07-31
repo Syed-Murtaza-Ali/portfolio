@@ -3,20 +3,20 @@ import { createTimeline, animate, stagger, svg } from "animejs";
 
 // status: "complete" | "active" | "pending"
 const NODE_FILL = {
-    complete: "#0ea5e9",
-    active: "#38bdf8",
-    pending: "#1e293b",
+    complete: "#15846e",
+    active: "#8052ff",
+    pending: "#262626",
 };
 
 const NODE_STROKE = {
-    complete: "#7dd3fc",
-    active: "#7dd3fc",
-    pending: "#475569",
+    complete: "#4fc9ab",
+    active: "#b9a6ff",
+    pending: "#525252",
 };
 
 const BADGE_CLASS = {
     complete: "text-emerald-400",
-    active: "text-sky-400",
+    active: "text-electric-iris",
     pending: "text-gray-500",
 };
 
@@ -74,9 +74,9 @@ function JourneyTimeline({ items }) {
                 if (activeBadges.length) {
                     animate(activeBadges, {
                         backgroundColor: [
-                            "rgba(56,189,248,0)",
-                            "rgba(56,189,248,0.25)",
-                            "rgba(56,189,248,0)",
+                            "rgba(128,82,255,0)",
+                            "rgba(128,82,255,0.25)",
+                            "rgba(128,82,255,0)",
                         ],
                         duration: 900,
                         ease: "inOutSine",
@@ -117,7 +117,7 @@ function JourneyTimeline({ items }) {
                     className="journey-line"
                     d={linePath}
                     fill="none"
-                    stroke="#334155"
+                    stroke="#3f3f3f"
                     strokeWidth="2"
                 />
 
@@ -145,7 +145,7 @@ function JourneyTimeline({ items }) {
                                     cy={cy}
                                     r="9"
                                     fill="none"
-                                    stroke="#475569"
+                                    stroke="#525252"
                                     strokeWidth="1.5"
                                     strokeDasharray="3 3"
                                 />
@@ -167,7 +167,7 @@ function JourneyTimeline({ items }) {
                                     className="journey-check"
                                     d={`M${nodeX - 3},${cy} l2.2,2.4 l4.2,-5`}
                                     fill="none"
-                                    stroke="#020617"
+                                    stroke="#0a0a0a"
                                     strokeWidth="1.6"
                                     strokeLinecap="round"
                                     strokeLinejoin="round"

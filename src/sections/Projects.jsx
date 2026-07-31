@@ -20,7 +20,7 @@ function Projects() {
         <Section id="projects">
             {/* Heading */}
             <div className="max-w-3xl">
-                <p className="text-sm font-medium uppercase tracking-[0.35em] text-sky-400">
+                <p className="text-sm font-medium uppercase tracking-[0.35em] text-electric-iris">
                     FEATURED WORK
                 </p>
 
@@ -48,7 +48,7 @@ function Projects() {
                     {/* Content */}
                     <div className="p-7">
                         <div className="flex items-center gap-3">
-                            <span className="rounded-full bg-sky-500/10 px-3 py-1 text-xs text-sky-400">
+                            <span className="rounded-full bg-electric-iris/10 px-3 py-1 text-xs text-electric-iris">
                                 {featured.category}
                             </span>
                             <span className="text-sm text-gray-500">
@@ -152,7 +152,7 @@ function Projects() {
                             className="p-8 transition-all duration-300 hover:-translate-y-2"
                         >
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span className="rounded-full bg-white/5 px-3 py-1 text-sm text-sky-400">
+                                <span className="rounded-full bg-white/5 px-3 py-1 text-sm text-electric-iris">
                                     {project.category}
                                 </span>
 

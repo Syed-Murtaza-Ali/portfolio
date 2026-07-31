@@ -42,9 +42,9 @@ function Achievements() {
                 {highlights.map((item) => (
                     <GlassCard
                         key={item.title}
-                        className="p-8 hover:-translate-y-1 hover:border-sky-500/30"
+                        className="p-8 hover:-translate-y-1 hover:border-electric-iris/30"
                     >
-                        <p className="text-sm uppercase tracking-[0.25em] text-sky-400">
+                        <p className="text-sm uppercase tracking-[0.25em] text-electric-iris">
                             {item.subtitle}
                         </p>
 

@@ -51,9 +51,9 @@ function About() {
                 {cards.map((card) => (
                     <GlassCard
                         key={card.title}
-                        className="group p-8 transition duration-300 hover:-translate-y-2 hover:border-sky-500/30"
+                        className="group p-8 transition duration-300 hover:-translate-y-2 hover:border-electric-iris/30"
                     >
-                        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-500/10 text-sky-400">
+                        <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-electric-iris/10 text-electric-iris">
                             {card.icon}
                         </div>
 

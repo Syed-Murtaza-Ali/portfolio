@@ -18,7 +18,7 @@ function OtherProjects() {
                 {otherProjects.map((project) => (
                     <GlassCard
                         key={project.id}
-                        className="p-6 transition hover:-translate-y-1 hover:border-sky-500/30"
+                        className="p-6 transition hover:-translate-y-1 hover:border-electric-iris/30"
                     >
                         <div className="flex items-start justify-between gap-3">
                             <h3 className="font-semibold text-white">
@@ -26,8 +26,7 @@ function OtherProjects() {
                             </h3>
 
                             <div className="flex shrink-0 gap-2">
-                                <a
-                                    href={project.github}
+                                <a href={project.github}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="text-gray-500 transition hover:text-white"
@@ -37,11 +36,10 @@ function OtherProjects() {
                                 </a>
 
                                 {project.demo && (
-                                    <a
-                                        href={project.demo}
+                                    <a href={project.demo}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-gray-500 transition hover:text-sky-400"
+                                        className="text-gray-500 transition hover:text-electric-iris"
                                         aria-label={`${project.title} Live Demo`}
                                     >
                                         <HiGlobeAlt className="text-xl" />
@@ -60,8 +58,8 @@ function OtherProjects() {
                         />
                     </GlassCard>
                 ))}
-            </div>
-        </Section>
+            </div >
+        </Section >
     );
 }
 

@@ -4,20 +4,26 @@ function Button({
     children,
     primary = false,
     href,
+    external = false,
     className = "",
     ...props
 }) {
     const classes = clsx(
-        "inline-flex items-center justify-center rounded-xl px-6 py-3 text-sm font-medium transition-all duration-300",
+        "inline-flex items-center justify-center text-sm font-semibold uppercase tracking-[0.025em] transition-all duration-300",
         primary
-            ? "bg-sky-500 text-white hover:-translate-y-0.5 hover:bg-sky-400 hover:shadow-[0_10px_35px_rgba(14,165,233,.35)]"
-            : "border border-white/10 bg-white/[0.04] text-white hover:bg-white/[0.08]",
+            ? "rounded-full bg-[#8052ff] px-6 py-3.5 text-white hover:-translate-y-0.5 hover:brightness-110"
+            : "px-2 py-1 text-white/90 hover:text-[#ffb829]",
         className
     );
 
     if (href) {
         return (
-            <a href={href} className={classes} {...props}>
+            <a
+                href={href}
+                className={classes}
+                {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                {...props}
+            >
                 {children}
             </a>
         );
