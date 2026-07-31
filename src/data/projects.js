@@ -99,7 +99,7 @@ const projects = [
         status: "Complete",
 
         tagline:
-            "A convolutional neural network project for facial emotion recognition.",
+            "A Convolutional Neural Network that classifies facial expressions into 7 emotions — angry, disgust, fear, happy, neutral, sad, surprise — trained from scratch with TensorFlow/Keras, and deployed as an interactive Gradio and Streamlit app.",
         problem:
             "Recognizing human emotion from facial expressions is a foundational computer vision task with applications from UX research to accessibility tools.",
         solution:

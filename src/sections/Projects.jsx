@@ -149,7 +149,7 @@ function Projects() {
                     others.map((project) => (
                         <GlassCard
                             key={project.id}
-                            className="p-8 transition-all duration-300 hover:-translate-y-2"
+                            className="flex h-full flex-col p-8 transition-all duration-300 hover:-translate-y-2"
                         >
                             <div className="flex flex-wrap items-center justify-between gap-2">
                                 <span className="rounded-full bg-white/5 px-3 py-1 text-sm text-electric-iris">
@@ -179,7 +179,7 @@ function Projects() {
 
                             <TechTags items={project.technologies} size="md" className="mt-8" />
 
-                            <div className="mt-8 flex items-center justify-between">
+                            <div className="mt-auto flex items-center justify-between pt-8">
                                 <div className="flex gap-3">
                                     {project.github && (
                                         <Button href={project.github}>GitHub</Button>
